@@ -1,5 +1,0 @@
-﻿# devops-day1-lab
-# Review checklist
-  - Review
-  - Test
-  - Approve
